@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.json",
+  "include": ["./**/*.ts", "../cypress.d.ts", "support/commands.ts"],
+  "exclude": [],
+  "compilerOptions": {
+    "types": [ "cypress" ],
+    "lib": ["es2016", "dom"],
+    "isolatedModules": false,
+    "allowJs": true,
+    "noEmit": true
+  }
+}
