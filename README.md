@@ -92,7 +92,3 @@ This disables React Fast Refresh for spec files only. JSX transformation still w
 - Vite: 8.0.10
 - Node: 24.x
 - OS: macOS
-
-## Reproduction repo
-
-https://github.com/petertellgren/cypress-headed-bug
