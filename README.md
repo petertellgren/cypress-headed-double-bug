@@ -1,13 +1,12 @@
-# Component tests with local React components are evaluated twice in headed mode (Vite 8)
+# Component tests with local React components are evaluated twice in headed mode (Vite 8) [ISSUE 33750](https://github.com/cypress-io/cypress/issues/33750)
 
 ## Current behavior
 
 When running component tests in headed mode (`cypress open --component`) with Vite 8 and `@vitejs/plugin-react` v6, any `.cy.tsx` spec file that defines a React component (e.g. a `Subject` wrapper) has all its `describe`/`it` blocks registered twice. 
 The test sidebar shows duplicated entries and tests run twice.
+![Screenshot of cypress double evaluation.](./assets/double.png)
 
 This does NOT happen in headless mode (`cypress run --component`).
-
-![Screenshot of cypress double evaluation.](./assets/double.png)]
 
 ## Desired behavior
 
